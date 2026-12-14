@@ -82,7 +82,7 @@ class ClosedWeekdayProblemTest(PickupProblemBase):
             (sunday_closed, "2026-12-07", DONE),
             (tuesday_closed, "2026-12-08", "선택한 날(화요일)은 화요점 휴무일입니다."),
             (tuesday_closed, "2026-12-07", DONE),
-            (tuesday_closed, "2026-12-09", DONE),
+            (tuesday_closed, "2026-12-02", DONE),  # 수요일(7일 이내)
             (self.store, "2026-12-08", DONE),  # 본점: 화~토는 받는다
             (self.store, "2026-12-02", DONE),
             (self.store, "2026-12-03", DONE),
